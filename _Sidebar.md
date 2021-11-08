@@ -10,3 +10,19 @@
     * [Open it and press the Down Arrow button and Choose Ubuntu 18.04](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#open-it-and-press-the-down-arrow-button-and-choose-ubuntu-1804)
    
 * ### [Install ROS](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS)
+  * [Configure your Ubuntu repositories](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#configure-your-ubuntu-repositories)
+    * [Setup your sources.list](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#setup-your-sourceslist)
+    * [Set up your keys](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#set-up-your-keys)
+  * [Installation](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#installation)
+    * [Update your Debian package index](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#first-make-sure-your-debian-package-index-is-up-to-date)
+    * [Install The Packages ](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#desktop-full-install-recommended-)
+  * [Environment setup](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#environment-setup)
+  * [Dependencies for building packages](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#dependencies-for-building-packages)
+  * [Initialize rosdep](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#initialize-rosdep)
+
+
+
+
+
+
+
