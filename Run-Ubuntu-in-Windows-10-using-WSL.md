@@ -1,6 +1,6 @@
-# Ros Tutorial
 
-![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/Screenshot%20(1).png?raw=true)
+
+![](https://developer-tech.com/wp-content/uploads/sites/3/2021/10/windows-subsystem-for-linux-wsl-microsoft.png)
 
 
 ## 1. Install Wsl
@@ -52,6 +52,20 @@ Open Settings --> System --> About
 ### 7. Lunch the app and choose your Name and Pass 
 
 ![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/ubuntuName.jpg?raw=true)
+
+
+## 2. Install Windows New Terminal 
+
+### [Go to this link to install ](https://www.microsoft.com/en-eg/p/windows-terminal/9n0dx20hk701?rtc=1#activetab=pivot:overviewtab)
+
+### Open it and press the Down Arrow button and Choose Ubuntu 18.04 
+
+![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/Terminal.jpg?raw=true)
+
+![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/Terminal2.jpg?raw=true)
+
+
+***
 
 ### Now You Have Ubuntu running in your Windows Machine 👍 
 
