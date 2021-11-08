@@ -1,2 +1,12 @@
-* ### [Install WSL2](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL)
+* ### [Run Ubuntu in Windows 10 using WSL](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL)
+  * [Install WSL2](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#1-install-wsl)
+    * [Check that Your windows is compatible](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#1-check-that-your-windows-is-compatible)
+    * [Open PowerShell as Administrator](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#2-open-powershell-as-administrator)
+    * [Run This Commands](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#3-run-this-commands)
+    *  [Install Ubuntu 18.04 from Microsoft Store](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#6-install-ubuntu-1804-from--microsoft-store)
+    * [Lunch the app and choose your Name and Pass](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#7-lunch-the-app-and-choose-your-name-and-pass)
+  * [Install Windows New Terminal](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#2-install-windows-new-terminal)
+    * [Go to this link to install](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#go-to-this-link-to-install-)
+    * [Open it and press the Down Arrow button and Choose Ubuntu 18.04](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Run-Ubuntu-in-Windows-10-using-WSL#open-it-and-press-the-down-arrow-button-and-choose-ubuntu-1804)
+   
 * ### [Install ROS](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS)
