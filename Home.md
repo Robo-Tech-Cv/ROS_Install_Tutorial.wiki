@@ -1,4 +1,4 @@
-### These are the required steps to run ROS in your Windows 10 Machine to simulate ROVs
+**These are the required steps to run ROS in your Windows 10 Machine to simulate ROVs**
 
 ![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/Sim.jpg?raw=true)
 
