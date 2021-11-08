@@ -29,13 +29,32 @@ Open Settings --> System --> About
 
 ### 4. Download the Linux kernel update package
 
-* download form this [link](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)
+* download from this [link](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)
 
 * run the file and this should be the output 
 
 ![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/Linux%20kernel%20update%20package.jpg?raw=true)
 
 > if you get another massage or failure try restarting your pc or updating it
+
+### 6. Run This Command 
+``` wsl --set-default-version 2 ```
+
+### 6. Install Ubuntu 18.04 from [ Microsoft Store](https://www.microsoft.com/en-eg/p/ubuntu-1804-lts/9n9tngvndl3q?rtc=1#activetab=pivot:overviewtab)
+![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/ubuntuStore.jpg?raw=true)
+
+![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/ubuntuStore2.jpg?raw=true)
+
+![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/ubuntuStore3.jpg?raw=true)
+
+![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/ubuntuStore4.jpg?raw=true)
+
+### 7. Lunch the app and choose your Name and Pass 
+
+![](https://github.com/technoo0/ROS_Install_Tutorial/blob/main/ubuntuName.jpg?raw=true)
+
+### Now You Have Ubuntu running in your Windows Machine 👍 
+
 
 
  
