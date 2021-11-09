@@ -25,6 +25,8 @@
 
 3. `roslaunch uuv_control_cascaded_pid key_board_velocity.launch uuv_name:=rexrov model_name:=rexrov`
 
-**now if you but the course in the same terminal that you ran the command number 3 in you should be able to control the rov that in the gazebo window**
+**now if you but the cursor in the same terminal that you ran the command number 3 in you should be able to control the rov that in the gazebo window**
+
+![](https://github.com/technoo0/ROS_Install_Tutorial/raw/main/Sim.jpg?raw=true)
 
 
