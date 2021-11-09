@@ -21,6 +21,7 @@
   * [Dependencies for building packages](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#dependencies-for-building-packages)
   * [Initialize rosdep](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#initialize-rosdep)
 
+### 3.  [Install UUV Simulator Package](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-UUV-Simulator-Package)
 
 
 
