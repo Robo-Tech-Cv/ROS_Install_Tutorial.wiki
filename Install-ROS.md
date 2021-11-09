@@ -19,7 +19,7 @@ Setup your computer to accept software from packages.ros.org.
 `sudo apt update`
 
 
-### Desktop-Full Install: (Recommended) :
+### Install The Ros Packages: 
 `sudo apt install ros-melodic-desktop-full`
 
 
