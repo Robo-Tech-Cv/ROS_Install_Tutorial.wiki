@@ -30,11 +30,12 @@ It's convenient if the ROS environment variables are automatically added to your
 
 
 `echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
+
+
 `source ~/.bashrc`
 
 
 
-`source /opt/ros/melodic/setup.bash`
 
 ## Dependencies for building packages
 
