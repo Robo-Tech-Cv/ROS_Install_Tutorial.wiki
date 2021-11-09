@@ -20,7 +20,7 @@
   * [Dependencies for building packages](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#dependencies-for-building-packages)
   * [Initialize rosdep](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-ROS#initialize-rosdep)
 
-
+* ### [Enable the WSL to Open GUI windows](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Enable-the-WSL-to-Open-GUI-windows)
 
 * ### [Install UUV Simulator Package](https://github.com/technoo0/ROS_Install_Tutorial/wiki/Install-UUV-Simulator-Package)
 
