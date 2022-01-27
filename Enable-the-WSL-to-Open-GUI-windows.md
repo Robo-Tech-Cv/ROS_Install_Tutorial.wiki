@@ -10,9 +10,9 @@
 ## IMPORTANT DO THIS 
 
 * ### run this commands to avoid copying and pasting every time you open new terminal 
-  * `echo "source export GAZEBO_IP=127.0.0.1" >> ~/.bashrc`
-  * `echo "source export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print }'):0 " >> ~/.bashrc`
-  * `echo "source export LIBGL_ALWAYS_INDIRECT=0" >> ~/.bashrc`
+  * `echo "export GAZEBO_IP=127.0.0.1" >> ~/.bashrc`
+  * `echo "export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print }'):0 " >> ~/.bashrc`
+  * `echo "export LIBGL_ALWAYS_INDIRECT=0" >> ~/.bashrc`
 
   * `source ~/.bashrc`
 
