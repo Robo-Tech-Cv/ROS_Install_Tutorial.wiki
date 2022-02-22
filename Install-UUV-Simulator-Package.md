@@ -5,6 +5,7 @@
 ### Install the Package
  
 `sudo apt install ros-melodic-uuv-simulator`
+`sudo apt install ros-melodic-web-video-server`
 
 
 ### Change some things 
