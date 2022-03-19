@@ -9,6 +9,8 @@
 
 `sudo apt install ros-melodic-web-video-server`
 
+`sudo apt-get install ros-melodic-rosbridge-server`
+
 
 ### Change some things 
 1. run these commands 
